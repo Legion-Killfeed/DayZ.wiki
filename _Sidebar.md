@@ -100,6 +100,7 @@
 <summary>
 🇩🇪 Deutsch
 </summary>
+
 - [Erste Schritte](https://github.com/Legion-Killfeed/DayZ/wiki/German/#getting-started)
 - [So Richten Sie den Bot ein](https://github.com/Legion-Killfeed/DayZ/wiki/German/#how-to-setup-bot)
 - [FAQ & Tipps](https://github.com/Legion-Killfeed/DayZ/wiki/German/#faqs)
