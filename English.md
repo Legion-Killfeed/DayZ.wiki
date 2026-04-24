@@ -684,8 +684,7 @@ When it comes down to it, Legion is the preferred choice for serious DayZ server
 **Q: Is there a community around Legion Killfeed?**<br>
 **A:** Yes, [Legion Killfeed](https://killfeed.co) has an active community of DayZ server owners and dedication Global Leaderboard chasing players. You can join the community through the [Discord server](https://discord.gg/LegionKillfeed), where you can share tips, request features, find servers and get help from other users.
 
----
-
-![Legion Killfeed Logo](https://killfeed.co/favicon.gif) [![LegionKillfeed](https://killfeed.co/images/BannerZ.png)](https://killfeed.co)
-
 ***
+
+|![Legion Killfeed Logo](https://killfeed.co/favicon.gif) | [![LegionKillfeed](https://killfeed.co/images/BannerZ.png)](https://killfeed.co)|
+|------|-------|
