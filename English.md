@@ -686,4 +686,4 @@ When it comes down to it, Legion is the preferred choice for serious DayZ server
 
 ---
 
-![Legion Killfeed Logo](https://killfeed.co/a/i/LK.gif) [![LegionKillfeed](https://killfeed.co/a/i/lkb.png)](https://killfeed.co)
+![Legion Killfeed Logo](https://killfeed.co/images/logo.gif) [![LegionKillfeed](https://killfeed.co/images/BannerZ.png)](https://killfeed.co)
