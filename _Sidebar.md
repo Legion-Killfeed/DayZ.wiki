@@ -1,13 +1,13 @@
-[![Legion Killfeed](https://killfeed.co/a/i/lkb.png)](Home)
+[![Legion Killfeed](https://killfeed.co/images/LegionKillfeed.gif)](Home)
 
-![Legion Killfeed Logo](https://killfeed.co/a/i/LK.gif)
+![Legion Killfeed Logo](https://killfeed.co/images/BannerZ.png)
 
-| [![Discord for Legion Killfeed](https://killfeed.co/a/gh/LegionCord.png)](https://discord.gg/LegionKillfeed) |
+| [![Discord for Legion Killfeed](https://killfeed.co/images/misc/LegionCord.png)](https://discord.gg/LegionKillfeed) |
 |-------------|
-| [![KoFi for Legion Killfeed](https://killfeed.co/a/gh/LegionFi.png)](https://ko-fi.com/LegionKillfeed) |
-| [![TikTok for Legion Killfeed](https://killfeed.co/a/gh/LegionTok.png)](https://www.tiktok.com/@legionkillfeed) |
-| [![YouTube for Legion Killfeed](https://killfeed.co/a/gh/LegionTube.png)](https://youtube.com/@LegionKillfeed) |
-| [![Donate Via PayPal](https://killfeed.co/a/gh/LegionPay.png)](https://PayPal.Me/CoderSoul) |
+| [![KoFi for Legion Killfeed](https://killfeed.co/images/misc/LegionFi.png)](https://ko-fi.com/LegionKillfeed) |
+| [![TikTok for Legion Killfeed](https://killfeed.co/images/misc/LegionTok.png)](https://www.tiktok.com/@legionkillfeed) |
+| [![YouTube for Legion Killfeed](https://killfeed.co/images/misc/LegionTube.png)](https://youtube.com/@LegionKillfeed) |
+| [![Donate Via PayPal](https://killfeed.co/images/misc/LegionPay.png)](https://PayPal.Me/CoderSoul) |
 
 <details>
 <summary>
