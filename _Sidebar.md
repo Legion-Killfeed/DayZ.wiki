@@ -212,4 +212,4 @@
 
 ---
 
-[![Legion Killfeed is rated the best](https://i.ibb.co/VYG3WVvg/Legion-Best.png)](https://www.trustpilot.com/review/killfeed.co)  
+[![Legion Killfeed is rated the best](https://i.ibb.co/678gRqPC/legion-killfeed-higest-rating-trustpilot.png)](https://www.trustpilot.com/review/killfeed.co)  
